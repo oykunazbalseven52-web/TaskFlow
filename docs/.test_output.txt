@@ -1,0 +1,50 @@
+
+> taskflow@1.0.0 test
+> node --test tests/
+
+✔ malformed URL encoding returns 400 BAD_REQUEST instead of 500 (48.1365ms)
+✔ repeated projectId or assignee query parameters return 400 INVALID_QUERY (12.629667ms)
+✔ non-JSON Content-Type gets a helpful validation message (57.747375ms)
+✔ date-only dueDate is stored as the end of that day (UTC) (10.542833ms)
+✔ sub-list routes filter by status (12.6405ms)
+✔ project CRUD, duplicate names, project tasks and deletion integrity (150.237458ms)
+✔ project validation rejects missing, malformed, immutable and unknown fields (11.025791ms)
+✔ percentage handles zero and rounds to two decimals (0.518084ms)
+✔ buildsummary fixed fixture (0.475542ms)
+✔ buildcompleted fixed fixture (0.661083ms)
+✔ buildpending fixed fixture (0.088958ms)
+✔ buildpriority fixed fixture (0.093291ms)
+✔ buildassignees fixed fixture (13.137333ms)
+✔ buildprojects fixed fixture (0.152417ms)
+✔ buildoverdue fixed fixture (0.098958ms)
+✔ empty datasets return zero counts and empty lists (0.132791ms)
+✔ overdue boundary excludes due now, future, null and finished tasks (0.248458ms)
+✔ all seven report endpoints calculate known data and exclude finished overdue tasks (121.908209ms)
+✔ empty reports return zeros and empty lists (7.675041ms)
+✔ missing collection is created as an empty JSON array (9.938458ms)
+✔ corrupt collection is rejected without changing bytes: {broken json (4.087708ms)
+✔ corrupt collection is rejected without changing bytes: {"not":"an array"} (3.3285ms)
+✔ 50 concurrent updates retain every item and leave no temporary files (139.42825ms)
+✔ queue recovers after a failed mutation (4.633958ms)
+✔ health, standard 404, malformed JSON, body limit and server header (77.081625ms)
+DATA_FILE_CORRUPTED: Data file "tasks.json" contains invalid JSON.
+✔ production environment hides stack traces for validation and storage errors (11.593ms)
+✔ logger writes the expected health line through logWrite (3.610083ms)
+✔ filters individually and together; assignee is case insensitive (0.752042ms)
+✔ search matches title and description without case sensitivity (0.107375ms)
+✔ sorting uses priority rank, dates, title and null due dates last in both orders (0.221583ms)
+✔ pagination returns exact metadata including empty and out of range pages (0.115875ms)
+✔ completedAt is set, preserved and cleared for every transition (0.090833ms)
+✔ task CRUD, defaults, partial updates, completedAt and GET after DELETE (85.6935ms)
+✔ all task body validation paths reject invalid input (23.682375ms)
+✔ search, assignee route, combined filters, pagination and sorting (11.133875ms)
+✔ invalid query parameters return INVALID_QUERY (9.605542ms)
+✔ 50 parallel POST requests persist 50 unique tasks across app recreation (38.895333ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 339.096208
